@@ -1,3 +1,12 @@
+import AppRouter from "./routes/AppRouter";
+
+export const App = () => {
+  return (
+    <AppRouter></AppRouter>
+  );
+}
+
+/*
 import logo from './logo.svg';
 import './App.css';
 
@@ -23,3 +32,4 @@ function App() {
 }
 
 export default App;
+*/
